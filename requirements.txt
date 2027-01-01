@@ -1,0 +1,6 @@
+lea==4.0.1
+numpy
+scipy
+matplotlib
+jupyterlab
+nbconvert
