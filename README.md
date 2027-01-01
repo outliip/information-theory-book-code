@@ -28,3 +28,7 @@ jupyter nbconvert --to notebook --execute --output-dir /tmp/book-code notebooks/
 ```
 
 The code targets Lea 4. In Lea 3, `entropy` and `mean` were properties, so `x.entropy` must now be written `x.entropy()`.
+
+## License
+
+The code is released under the [MIT License](LICENSE).
